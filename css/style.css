@@ -1,0 +1,15 @@
+/* ==========================================================
+ *  PachCorp — arkusz stylów (punkt wejścia)
+ *
+ *  Kolejność ma znaczenie: od ogółu do szczegółu.
+ *
+ *    base.css        zmienne (kolory, rozmiary), reset, typografia
+ *    effects.css     tło strony, animacje, pojawianie się przy przewijaniu
+ *    layout.css      nagłówek, sekcje, hero, stopka
+ *    components.css  przyciski, karty, galeria, oś czasu, dokumenty prawne
+ * ========================================================== */
+
+@import url("base.css");
+@import url("effects.css");
+@import url("layout.css");
+@import url("components.css");
